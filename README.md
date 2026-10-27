@@ -34,7 +34,7 @@ The application is designed to provide meaningful insights into global happiness
    streamlit run app.py
    ```
 
-4. Open browser at: [http://localhost:8501](http://localhost:8501)
+
 
 ---
 
